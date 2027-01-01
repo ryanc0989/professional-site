@@ -4,8 +4,6 @@
   --muted: #6f6a60;
   --line: #e3ded3;
   --accent: #0e5f5b;
-  --marvel-red: #ed1d24;
-  --natgeo-yellow: #ffcc00;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
@@ -15,7 +13,7 @@ body {
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   line-height: 1.6;
 }
-.wrap { max-width: 960px; margin: 0 auto; padding: 0 1.5rem; }
+.wrap { max-width: 880px; margin: 0 auto; padding: 0 1.5rem; }
 h1, h2, h3 { font-family: 'Fraunces', Georgia, serif; font-weight: 600; line-height: 1.15; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
@@ -26,61 +24,44 @@ a:hover { text-decoration: underline; }
 .summary { font-size: 1.12rem; color: #3c3a35; max-width: 46rem; margin-bottom: 1.25rem; }
 .contact { font-size: 0.95rem; color: var(--muted); }
 
-.stats { border-bottom: 1px solid var(--line); padding: 2.5rem 0; background: #fffdf8; }
-.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; }
+.stats { border-bottom: 1px solid var(--line); padding: 2rem 0; background: #fffdf8; }
+.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
 .stat { display: flex; flex-direction: column; }
-.num { font-family: 'Fraunces', Georgia, serif; font-size: 2.25rem; font-weight: 700; color: var(--accent); line-height: 1; }
-.label { font-size: 0.85rem; color: var(--muted); line-height: 1.4; margin-top: 0.5rem; }
+.num { font-family: 'Fraunces', Georgia, serif; font-size: 2rem; font-weight: 700; color: var(--accent); }
+.label { font-size: 0.82rem; color: var(--muted); line-height: 1.4; }
 
-main { padding: 3.5rem 0 1.5rem; }
-section { margin-bottom: 4rem; }
-h2 { font-size: 1.75rem; margin-bottom: 2rem; padding-bottom: 0.6rem; border-bottom: 2px solid var(--ink); }
+main { padding: 3rem 0 1rem; }
+section { margin-bottom: 3.5rem; }
+h2 { font-size: 1.5rem; margin-bottom: 1.5rem; padding-bottom: 0.5rem; border-bottom: 2px solid var(--ink); }
 
-.product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.75rem; margin-top: 1.5rem; }
-.product-card { background: #fff; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.06); transition: transform 0.2s, box-shadow 0.2s; }
-.product-card:hover { transform: translateY(-4px); box-shadow: 0 8px 16px rgba(0,0,0,0.1); }
-.product-image { height: 200px; position: relative; display: flex; align-items: center; justify-content: center; }
-.marvel-placeholder { background: linear-gradient(135deg, #ed1d24 0%, #8b0000 100%); }
-.natgeo-placeholder { background: linear-gradient(135deg, #ffcc00 0%, #e6b800 100%); }
-.abc-placeholder { background: linear-gradient(135deg, #1a1a1a 0%, #000 100%); }
-.product-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: rgba(0,0,0,0.3); }
-.brand-label { font-family: 'Fraunces', Georgia, serif; font-size: 1.5rem; font-weight: 700; color: #fff; text-shadow: 0 2px 8px rgba(0,0,0,0.4); }
-.product-content { padding: 1.5rem; }
-.product-content h3 { font-size: 1.15rem; margin-bottom: 0.35rem; }
-.product-role { font-size: 0.82rem; color: var(--accent); font-weight: 500; margin-bottom: 0.75rem; }
-.product-content p { font-size: 0.92rem; color: #3c3a35; line-height: 1.5; }
-
-.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-.card { background: #fffdf8; border: 1px solid var(--line); border-radius: 12px; padding: 1.75rem; transition: box-shadow 0.2s; }
-.card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
-.card-icon { font-size: 2rem; margin-bottom: 0.75rem; }
-.card h3 { font-size: 1.1rem; margin-bottom: 0.6rem; }
-.card p { font-size: 0.9rem; color: #3c3a35; line-height: 1.5; }
-
-.job { margin-bottom: 2.75rem; }
+.job { margin-bottom: 2.5rem; }
 .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
-.job-head h3 { font-size: 1.25rem; }
+.job-head h3 { font-size: 1.2rem; }
 .org { color: var(--accent); font-weight: 500; font-size: 0.95rem; }
 .dates { color: var(--muted); font-size: 0.88rem; white-space: nowrap; }
-.job-intro { margin: 0.85rem 0 1.15rem; color: #3c3a35; }
-.mandate { margin-top: 1.35rem; padding-left: 1.15rem; border-left: 2px solid var(--line); }
-.mandate h4 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 0.6rem; }
-.mandate ul { padding-left: 1.3rem; }
-.mandate li { margin-bottom: 0.55rem; color: #3c3a35; }
+.job-intro { margin: 0.75rem 0 1rem; color: #3c3a35; }
+.mandate { margin-top: 1.25rem; padding-left: 1rem; border-left: 2px solid var(--line); }
+.mandate h4 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent); margin-bottom: 0.5rem; }
+.mandate ul { padding-left: 1.2rem; }
+.mandate li { margin-bottom: 0.5rem; color: #3c3a35; }
 
-.entries { display: flex; flex-direction: column; gap: 1.75rem; }
-.entry { display: grid; grid-template-columns: 180px 1fr; gap: 1.5rem; }
+.entries { display: flex; flex-direction: column; gap: 1.5rem; }
+.entry { display: grid; grid-template-columns: 170px 1fr; gap: 1.25rem; }
 .when { color: var(--muted); font-size: 0.88rem; padding-top: 0.2rem; }
-.entry h3 { font-size: 1.05rem; margin-bottom: 0.2rem; }
-.entry p { color: #3c3a35; font-size: 0.95rem; margin-top: 0.3rem; }
+.entry h3 { font-size: 1.05rem; margin-bottom: 0.15rem; }
+.entry p { color: #3c3a35; font-size: 0.95rem; margin-top: 0.25rem; }
 
-footer { border-top: 1px solid var(--line); padding: 2.25rem 0; margin-top: 1.5rem; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; }
+.card { background: #fffdf8; border: 1px solid var(--line); border-radius: 10px; padding: 1.25rem; }
+.card h3 { font-size: 1rem; margin-bottom: 0.5rem; }
+.card p { font-size: 0.9rem; color: #3c3a35; }
+
+footer { border-top: 1px solid var(--line); padding: 2rem 0; margin-top: 1rem; }
 footer p { font-size: 0.88rem; color: var(--muted); }
 
-@media (max-width: 768px) {
-  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+@media (max-width: 720px) {
+  .stats-grid { grid-template-columns: repeat(2, 1fr); }
   .grid3 { grid-template-columns: 1fr; }
-  .entry { grid-template-columns: 1fr; gap: 0.35rem; }
+  .entry { grid-template-columns: 1fr; gap: 0.25rem; }
   .hero { padding: 3.5rem 0 2.5rem; }
-  .product-grid { grid-template-columns: 1fr; }
 }
