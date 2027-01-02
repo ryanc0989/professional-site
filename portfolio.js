@@ -54,7 +54,7 @@ function render() {
   const [view, key] = location.hash.slice(1).split('/');
   const timeline = view === 'timeline';
   const selected = stories.find(story => story.dataset.id === key)
-    || stories.find(story => story.dataset.id === 'cuento');
+    || stories.find(story => story.dataset.id === 'aix');
   const index = stories.indexOf(selected);
   const { id } = selected.dataset;
   const title = selected.querySelector('h2').textContent;
