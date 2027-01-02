@@ -20,3 +20,9 @@ A single-page portfolio with a project map and a chronological view. Open `index
 ## Review
 
 Check Map and Timeline at 375, 768 and 1440 pixels wide. Select each stop, change views, reload a shared link and use Back. Check keyboard focus, the two footer dialogs and the mobile timeline controls. GitHub Pages can serve the root of the main branch without a build.
+
+## Product case studies
+
+Each Disney project links to a static page in `work/`. All six pages use `work/style.css` and link to the selected project in both the map and the timeline. Opening `index.html` locally works without a web server.
+
+See the links under Sources & credits for public references and image credits. The National Geographic page includes the article controls and Library navigation visual from Matt Bonini’s design case study.
