@@ -3,117 +3,200 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ryan Cardone — Product Leadership</title>
-  <meta name="description" content="Ryan Cardone — product leader across consumer growth, AI and platforms. 15+ years across consumer technology, enterprise platforms and financial services.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#072f2a">
+  <title>Ryan Cardone — Product leadership at Disney</title>
+  <meta name="description" content="Explore Ryan Cardone’s work in product leadership at Disney, from ABC News and National Geographic to Marvel Unlimited, Cuento and AI platforms.">
+  <link rel="icon" href="assets/station.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script defer src="portfolio.js"></script>
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <p class="eyebrow">Product Leadership · Consumer Growth, AI &amp; Platforms</p>
-      <h1>Ryan Cardone</h1>
-      <p class="summary">A technically grounded product leader who transforms fragmented capabilities into scalable platforms, drives organizational adoption, and translates technology investments into measurable business outcomes — 15+ years across consumer technology, enterprise platforms and financial services.</p>
-      <p class="contact">
-        <a href="mailto:ryancardone@gmail.com">ryancardone@gmail.com</a> ·
-        <a href="tel:+17277763583">727-776-3583</a> ·
-        <a href="https://linkedin.com/in/rcardone" target="_blank" rel="noopener">linkedin.com/in/rcardone</a>
-      </p>
-    </div>
-  </header>
-
-  <section class="stats" aria-label="Career highlights">
-    <div class="wrap stats-grid">
-      <div class="stat"><span class="num">300%</span><span class="label">subscription growth on the 2021 National Geographic mobile relaunch</span></div>
-      <div class="stat"><span class="num">3M+</span><span class="label">incremental engagements driven by ML recommendations &amp; personalization</span></div>
-      <div class="stat"><span class="num">50+</span><span class="label">consumer apps powered by the Cuento shared platform</span></div>
-      <div class="stat"><span class="num">15+</span><span class="label">years across consumer tech, enterprise platforms &amp; financial services</span></div>
-    </div>
-  </section>
-
-  <main class="wrap">
-    <section id="experience">
-      <h2>Professional Experience</h2>
-
-      <article class="job">
-        <header class="job-head">
-          <div>
-            <h3>Senior Manager, Product Management</h3>
-            <p class="org">The Walt Disney Company — New York, NY</p>
+  <div class="page">
+    <header>
+      <h1><a href="#map/cuento">Ryan Cardone</a></h1>
+      <span class="tagline">Product leadership at Disney</span>
+      <nav aria-label="Portfolio view" class="interactive">
+        <a href="#map/cuento" id="map-link">Map</a>
+        <a href="#timeline/cuento" id="timeline-link">Timeline</a>
+      </nav>
+      <a class="contact" href="mailto:ryancardone@gmail.com">Contact<span> Ryan</span></a>
+    </header>
+    <main>
+      <section class="network interactive" aria-label="Project map">
+        <div class="heading"><h2>The Walt Disney Company</h2><span>2013 – present</span></div>
+        <ul class="legend">
+          <li>Consumer products</li>
+          <li>Shared app platform</li>
+          <li>AI &amp; discovery</li>
+        </ul>
+        <div class="diagram">
+          <svg viewBox="0 0 840 600" preserveAspectRatio="none" aria-hidden="true">
+            <g fill="none" stroke-width="12" stroke-linecap="round">
+              <path stroke="var(--early)" stroke-width="5" d="M60 504H742Q812 504 812 430V148Q812 57 738 57H670"/>
+              <path stroke="var(--products)" d="M120 57H670"/>
+              <path stroke="var(--platform)" d="M120 57V124Q120 190 186 190H604Q670 190 670 124V57M400 57V190"/>
+              <path stroke="var(--ai)" d="M670 321H126Q51 321 51 246V126Q51 57 120 57"/>
+            </g>
+          </svg>
+          <div class="earlier heading"><h3>Before Disney</h3><span>2005 – 2013</span></div>
+          <nav id="stops" aria-label="Choose a project"></nav>
+        </div>
+      </section>
+      <div id="stories">
+        <article data-id="engineering" data-name="Engineering" data-date="2005–07" style="--accent:#9cf5cd">
+          <img src="assets/engineering.webp" alt="An illustration of a code editor" loading="lazy">
+          <div class="copy">
+            <p class="category">Software development</p>
+            <h2>Engineering</h2>
+            <h3>Writing<br> the code.</h3>
+            <p>I started as a web developer at St. Petersburg College and All Children’s Hospital. I built websites, intranet tools and database applications, and connected them to external services.</p>
+            <p class="outcome"><strong>Web apps</strong> for education and healthcare</p>
           </div>
-          <p class="dates">Mar 2016 – Present</p>
-        </header>
-        <p class="job-intro">Lead and develop product teams of up to seven, spanning acquisition and experience. Set strategy, OKRs and investment priorities with Directors and VPs across Product, Engineering, Design, Data, Editorial and Finance.</p>
-
-        <div class="mandate">
-          <h4>Consumer Products &amp; Commercial Growth</h4>
-          <ul>
-            <li>Own the product strategy for Marvel and National Geographic across web, mobile and OTT, from discovery and onboarding through subscriptions and long-term retention.</li>
-            <li>Led the 2021 National Geographic mobile relaunch, delivering 300% subscription growth and 45% retention improvement; 2021 Webby People’s Voice Winner.</li>
-            <li>Directed the CSG-to-Chargebee migration for 260K+ Marvel Unlimited subscribers, securing executive alignment on vendor selection and phased delivery to protect recurring revenue.</li>
-          </ul>
-        </div>
-
-        <div class="mandate">
-          <h4>Enterprise AI &amp; Developer Enablement</h4>
-          <ul>
-            <li>Established and lead AIX, Disney’s internal AI developer platform, defining model access, MCP integrations, reusable agent patterns and responsible AI governance.</li>
-            <li>Moved agentic tools from proof of concept to production for internal editorial, operations and customer experience workflows; drive engineering adoption and use evidence-led pilots to prioritize investment.</li>
-          </ul>
-        </div>
-
-        <div class="mandate">
-          <h4>Shared Platforms, Personalization &amp; Experimentation</h4>
-          <ul>
-            <li>Established Cuento, the shared platform behind 50+ consumer apps across ABC News, National Geographic and Marvel, enabling reuse of content, subscription and experimentation capabilities.</li>
-            <li>Led ML recommendations and intent-based personalization, driving 3M+ incremental engagements and a 15% subscription conversion lift; operationalized cross-brand experimentation and measurement.</li>
-            <li>Modernized customer engagement infrastructure, replacing Airship with Braze and aligning teams across shared channels, lifecycle messaging and analytics.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="job">
-        <header class="job-head">
-          <div>
-            <h3>Product Manager, ABC News Mobile Apps</h3>
-            <p class="org">The Walt Disney Company</p>
+        </article>
+        <article data-id="loyalty" data-name="Loyalty &amp; retail" data-date="2007–11" style="--accent:#ffcb70">
+          <img src="assets/loyalty.webp" alt="Illustration of a ScoreCard Rewards card" loading="lazy">
+          <div class="copy">
+            <p class="category">Product management</p>
+            <h2>Loyalty &amp; retail</h2>
+            <h3>Moving into<br> product.</h3>
+            <p>I moved into product management at Fidelity Information Systems, where I owned ScoreCard Rewards for banks and credit unions. At Triad Retail Media, I managed parts of the InStoresNow shopping experience on Walmart.com.</p>
+            <p class="outcome"><strong>Product strategy</strong> for loyalty and e-commerce</p>
           </div>
-          <p class="dates">Dec 2013 – Mar 2016</p>
-        </header>
-        <p class="job-intro">Launched flagship ABC News mobile products and expanded to OTT, smartwatch and VR, supporting breaking news, live video and content discovery at scale. Earned multiple Webby honors during tenure.</p>
-      </article>
-
-      <h2>Earlier Experience</h2>
-      <div class="entries">
-        <div class="entry"><div class="when">2013</div><div><h3>Head of Product</h3><p class="org">DOODAD LLC</p><p>Launched a global SIM-based roaming product in four months, supporting travelers in 50+ countries. Owned carrier partnerships, feasibility, pricing, consumer apps and go-to-market.</p></div></div>
-        <div class="entry"><div class="when">Oct 2012 – Apr 2013</div><div><h3>Product Manager – Ground Transportation Platform</h3><p class="org">Deem, Inc.</p><p>Owned enterprise ground transportation booking and payments products, including mobile roadmaps, back-office software and API platform enhancements.</p></div></div>
-        <div class="entry"><div class="when">Sep 2011 – Oct 2012</div><div><h3>Platform Operations – Serve Digital Payments</h3><p class="org">American Express</p><p>Led merchant API integrations for Serve digital wallet and Bill My Phone carrier billing; drove GNS certification and reliability work for Serve and Bluebird real-time payments.</p></div></div>
-        <div class="entry"><div class="when">Apr 2010 – Mar 2011</div><div><h3>Product Manager – InStoresNow Platform</h3><p class="org">Triad Retail Media</p><p>Owned the product roadmap for key areas of the InStoresNow e-commerce platform on Walmart.com, coordinating delivery with engineering and retail-media stakeholders.</p></div></div>
-        <div class="entry"><div class="when">Oct 2007 – Apr 2010</div><div><h3>Loyalty Digital Product Manager</h3><p class="org">Fidelity Information Systems</p><p>Owned ScoreCard Rewards, a consumer loyalty and redemption platform for card issuers, including banks and credit unions; delivered cardholder engagement and rewards features.</p></div></div>
-        <div class="entry"><div class="when">Apr 2006 – Oct 2007</div><div><h3>Web Developer</h3><p class="org">All Children’s Hospital</p><p>Built full-stack web and intranet applications, SQL-backed systems and third-party API integrations.</p></div></div>
-        <div class="entry"><div class="when">Apr 2005 – Apr 2006</div><div><h3>Web Application Developer</h3><p class="org">St. Petersburg College</p><p>Developed web applications and conducted requirements gathering, usability testing and staff training.</p></div></div>
+        </article>
+        <article data-id="amex" data-name="Amex" data-date="2011–12" style="--accent:#96daff">
+          <img src="assets/amex.png" alt="Blue American Express Serve prepaid cards from the 2012 campaign" loading="lazy">
+          <div class="copy">
+            <p class="category">Product · Digital payments</p>
+            <h2>American Express</h2>
+            <h3>Paying with<br> a wallet.</h3>
+            <p>At American Express, I led product work on merchant integrations for Pay with Serve and the Serve digital wallet. I also worked on Bill My Phone, which let customers charge purchases to their phone bill.</p>
+            <p class="outcome"><strong>Serve</strong> digital wallet and carrier billing</p>
+          </div>
+        </article>
+        <article data-id="deem" data-name="Deem" data-date="2012–13" style="--accent:#80e2be">
+          <img src="assets/deem.webp" alt="A car following a route on a city map" loading="lazy">
+          <div class="copy">
+            <p class="category">Product · Corporate travel</p>
+            <h2>Deem</h2>
+            <h3>Booking<br> a ride.</h3>
+            <p>At Deem, I managed ground transportation products for business travelers. I led the work to let people book cars in real time, alongside the company’s flight and hotel booking tools.</p>
+            <p class="outcome"><strong>Real-time booking</strong> for corporate ground travel</p>
+          </div>
+        </article>
+        <article data-id="doodad" data-name="DOODAD" data-date="2013" style="--accent:#ffd060">
+          <img src="assets/doodad.webp" alt="Illustration of a DOODAD international data SIM" loading="lazy">
+          <div class="copy">
+            <p class="category">Global connectivity</p>
+            <h2>DOODAD</h2>
+            <h3>Online when<br> you land.</h3>
+            <p>As head of product at DOODAD, I negotiated carrier agreements, set prices and led development of the apps travelers used to get online abroad. One data SIM worked in more than 50 countries.</p>
+            <p class="outcome"><strong>4 months</strong> from idea to launch</p>
+          </div>
+        </article>
+        <article data-id="abc" data-name="ABC News" data-date="2013–16" style="--accent:#8fceff">
+          <img src="assets/abc.webp" alt="ABC News app screens for breaking news, top stories and live coverage" loading="lazy">
+          <div class="copy">
+            <p class="category">News &amp; live video</p>
+            <h2>ABC News</h2>
+            <h3>Breaking news,<br> everywhere.</h3>
+            <p>I joined Disney in 2013 as product manager for ABC News mobile. As we took live coverage to connected TVs, watches and VR, I learned how the same story had to change from one screen to the next.</p>
+            <p class="outcome"><strong>Live video</strong> from phones to connected TVs</p>
+          </div>
+        </article>
+        <article data-id="cuento" data-name="Cuento" data-date="2016 onward" style="--accent:#c5b5ff">
+          <img src="assets/cuento.webp" alt="ABC News, National Geographic and Marvel Unlimited side by side" fetchpriority="high">
+          <div class="copy">
+            <p class="category">Platform strategy</p>
+            <h2>Cuento</h2>
+            <h3>Many brands.<br> Shared tools.</h3>
+            <p>I led product strategy for Cuento. ABC News, National Geographic and Marvel shared tools for publishing, subscriptions and testing. ESPN was also a platform tenant.</p>
+            <p class="outcome"><strong>50+</strong> apps on one platform</p>
+          </div>
+        </article>
+        <article data-id="natgeo" data-name="National Geographic" data-date="2021" style="--accent:#ffdd72">
+          <img src="assets/natgeo.webp" alt="National Geographic’s mobile reading experience against a mountain landscape" loading="lazy">
+          <div class="copy">
+            <p class="category">Growth &amp; retention</p>
+            <h2>National Geographic</h2>
+            <h3>Worth coming<br> back for.</h3>
+            <p>I led the National Geographic mobile relaunch, bringing navigation, video and the subscription experience together around repeat visits. Retention improved 45% and the app won a Webby People’s Voice award.</p>
+            <p class="outcome"><strong>300%</strong> subscription growth</p>
+          </div>
+        </article>
+        <article data-id="personalization" data-name="Personalization" data-date="2023 onward" style="--accent:#ffb4df">
+          <img src="assets/personalization.webp" alt="Overlapping orbits around the 3M+ engagement milestone" loading="lazy">
+          <div class="copy">
+            <p class="category">Machine learning</p>
+            <h2>Personalization</h2>
+            <h3>The next<br> story.</h3>
+            <p>I led recommendations and experimentation across Disney brands. We gave editors a way to balance their judgment with machine learning. Across the portfolio, subscription conversion rose 15%.</p>
+            <p class="outcome"><strong>3M+</strong> incremental engagements</p>
+          </div>
+        </article>
+        <article data-id="marvel" data-name="Marvel Unlimited" data-date="2025" style="--accent:#ff8369">
+          <img src="assets/marvel.webp" alt="Marvel Unlimited reading guides and comic discovery screens" loading="lazy">
+          <div class="copy">
+            <p class="category">Reader engagement</p>
+            <h2>Marvel Unlimited</h2>
+            <h3>One more<br> issue.</h3>
+            <p>My team introduced machine learning recommendations, built a comic discovery tool and improved the “Up Next” screen so readers could find another comic after the last page.</p>
+            <p class="outcome"><strong>25%+</strong> more books read per user in 2025</p>
+          </div>
+        </article>
+        <article data-id="aix" data-name="AIX Marketplace" data-date="Today" style="--accent:#b2eab6">
+          <img src="assets/aix.webp" alt="AIX lettering over a network of curved lines" loading="lazy">
+          <div class="copy">
+            <p class="category">Enterprise adoption</p>
+            <h2>AIX Marketplace</h2>
+            <h3>AI beyond<br> the pilot.</h3>
+            <p>I established and lead Disney’s AIX developer platform. We made approved AI tools easier to adopt, brought agents into production and measured usage alongside engineering activity.</p>
+            <p class="outcome"><strong>AI agents</strong> in editorial, operations and customer experience</p>
+          </div>
+        </article>
       </div>
-    </section>
-
-    <section id="expertise">
-      <h2>Core Expertise</h2>
-      <div class="grid3">
-        <div class="card"><h3>Leadership</h3><p>Portfolio strategy, organizational alignment, PM hiring and coaching, OKRs, product operating models, executive stakeholder management</p></div>
-        <div class="card"><h3>Consumer &amp; Commercial</h3><p>Customer acquisition, engagement and retention; subscription commerce, digital payments, loyalty, CRM and lifecycle marketing</p></div>
-        <div class="card"><h3>Platforms &amp; AI</h3><p>Enterprise and developer platforms, AI governance, generative and agentic AI, ML personalization, APIs, experimentation and analytics</p></div>
-      </div>
-    </section>
-
-    <section id="education">
-      <h2>Education</h2>
-      <p><strong>M.S., Management Information Systems</strong> — University of South Florida<br><strong>B.S., Information Technology</strong> — Florida State University</p>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap"><p>© 2026 Ryan Cardone · <a href="mailto:ryancardone@gmail.com">ryancardone@gmail.com</a> · <a href="https://linkedin.com/in/rcardone" target="_blank" rel="noopener">LinkedIn</a></p></div>
-  </footer>
+      <section class="chronology interactive" aria-label="Career timeline">
+        <div class="rail-scroll">
+          <div class="rail">
+            <div class="periods"><span>Before Disney</span><span>The Walt Disney Company</span><small>Some roles overlap.</small></div>
+            <nav id="years" aria-label="Choose a milestone"></nav>
+          </div>
+        </div>
+        <div class="stepper">
+          <a id="prev" aria-label="Previous milestone">←</a>
+          <span id="position"></span>
+          <a id="next" aria-label="Next milestone">→</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a id="hint" class="interactive" href="#timeline/cuento">See Cuento on the timeline →</a>
+      <a href="https://www.linkedin.com/in/rcardone">LinkedIn</a>
+      <button type="button" data-dialog="about">About Ryan</button>
+      <button type="button" data-dialog="credits">Image credits</button>
+    </footer>
+    <dialog id="about" aria-labelledby="about-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <h2 id="about-title">Ryan Cardone</h2>
+      <p>I started out writing software. Today I lead product teams at Disney, working on the apps people use to read comics and follow the news, and the platforms that power them.</p>
+      <p>As Senior Manager of Product Management, I’ve led teams of up to seven and worked with engineering, design, editorial and data teams to set product priorities.</p>
+      <h3>Education</h3>
+      <p>M.S. in Management Information Systems<br>University of South Florida</p>
+      <p>B.S. in Information Technology<br>Florida State University</p>
+      <a href="mailto:ryancardone@gmail.com">ryancardone@gmail.com</a>
+    </dialog>
+    <dialog id="credits" aria-labelledby="credits-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <h2 id="credits-title">Image credits</h2>
+      <p>Public app screens illustrate the products. They may show different releases from those I led. The SIM, rewards card, code, route and abstract graphics are illustrations.</p>
+      <ul>
+        <li><a href="https://www.nationalgeographic.com/adventure/article/your-shot-nepal-pictures">Nepal photograph · Chalongwong M., National Geographic</a></li>
+        <li><a href="https://mattbonini.com/work/national-geographic">National Geographic app · Matt Bonini</a></li>
+        <li><a href="https://www.marvel.com/articles/comics/all-new-all-different-marvel-unlimited-app-relaunch-announcement">Reading guides · Marvel Unlimited</a></li>
+        <li><a href="https://mwm.ai/it/apps/marvel-unlimited/607205403">Comic discovery · MWM</a></li>
+        <li><a href="https://abcnews.go.com/Technology/redesigned-abc-news-app/story?id=90174423">ABC News app · ABC News</a></li>
+        <li><a href="https://bolesblogs.com/2012/10/09/amex-prepaid-twins-bluebird-and-blue-serve/">Serve card · American Express, via David Boles (2012)</a></li>
+      </ul>
+    </dialog>
+  </div>
 </body>
 </html>
